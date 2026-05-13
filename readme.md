@@ -15,6 +15,12 @@
 ## 📌 Proje Özeti
 Bu proje, laboratuvar ortamında üretilmiş sismik akustik verileri kullanarak bir sonraki depreme kalan süreyi (**time_to_failure**) tahmin etmeyi amaçlayan ileri düzey bir makine öğrenmesi çalışmasıdır. 13. final projesi olarak tamamlanan bu çalışma, inşaat mühendisliği disiplini ile yapay zekayı birleştiren bir "Yapı Sağlığı İzleme" prototipidir.
 
+# 🌍 LANL Earthquake Prediction
+
+[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/serdaronal/LANL-Earthquake-Prediction)
+
+> **Canlı Uygulama:** [Buraya Tıklayarak Hugging Face Üzerinden Test Edebilirsiniz](https://huggingface.co/spaces/serdaronal/LANL-Earthquake-Prediction)
+
 **Çalışma Kapsamı:**
 *   Büyük ölçekli zaman serisi verileri ve sinyal işleme teknikleri.
 *   İstatistiksel ve frekans tabanlı (FFT) özellik mühendisliği.
