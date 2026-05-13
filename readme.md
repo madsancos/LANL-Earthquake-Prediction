@@ -17,9 +17,9 @@ Bu proje, laboratuvar ortamında üretilmiş sismik akustik verileri kullanarak 
 
 # 🌍 LANL Earthquake Prediction
 
-[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/serdaronal/LANL-Earthquake-Prediction)
+[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/sancos/LANL-Earthquake-Prediction-Public)
 
-> **Canlı Uygulama:** [Buraya Tıklayarak Hugging Face Üzerinden Test Edebilirsiniz](https://huggingface.co/spaces/serdaronal/LANL-Earthquake-Prediction)
+> **Canlı Uygulama:** [Buraya Tıklayarak Hugging Face Üzerinden Test Edebilirsiniz](https://huggingface.co/spaces/sancos/LANL-Earthquake-Prediction-Public)
 
 **Çalışma Kapsamı:**
 *   Büyük ölçekli zaman serisi verileri ve sinyal işleme teknikleri.
